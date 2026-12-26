@@ -1,0 +1,4 @@
+interface:
+  display_name: "liyiheng 李以恒深度研究专家"
+  short_description: "拆解复杂问题，追溯独立信源、检验反证、复算数字并说明判断边界"
+  default_prompt: "请用 $liyiheng-deep-research 深入研究这个问题，给出结论、关键证据、最强反证和会改变判断的条件。"
